@@ -6,10 +6,10 @@ class Solution:
 
         for i in range(r):
             for j in range(c):
-                for nr, nc in (i - 1, j), (i, j - 1):
-                    print(r, c, i, j)
-                    if (0 <= nr < r and 0 <= nc < c):
-                        dp[i][j] = min(dp[i][j], dp[nr][nc])
+                if i - 1 >= 0:
+                    dp[i][j] = min(dp[i][j], dp[i-1][j])
+                if j - 1 >= 0:
+                    dp[i][j] = min(dp[i][j], dp[i][j-1])
                 dp[i][j] += grid[i][j]
         return dp[-1][-1]
                     
