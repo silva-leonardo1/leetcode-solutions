@@ -82,6 +82,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0033-search-in-rotated-sorted-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
+| [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
@@ -125,4 +126,17 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
+| [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
