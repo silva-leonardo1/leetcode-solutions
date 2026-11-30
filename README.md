@@ -74,6 +74,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0072-edit-distance](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -135,6 +136,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0064-minimum-path-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0064-minimum-path-sum/) | Medium |
+| [0072-edit-distance](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
