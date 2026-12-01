@@ -3,8 +3,7 @@ class Solution:
         target = sum(nums)
         if target % 2 != 0:
             return False
-        else:
-            target = target // 2
+        target = target // 2
 
         dp = [False] * (target + 1)
         dp[0] = True
