@@ -9,9 +9,7 @@ class Solution:
             return x
         
         for u, v in edges:
-            print(u, v)
             rootu, rootv = find(u), find(v)
-
             if rootu == rootv:
                 return [u, v]
             parent[rootu] = rootv
