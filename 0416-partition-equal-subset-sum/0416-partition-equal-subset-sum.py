@@ -6,12 +6,12 @@ class Solution:
         else:
             target = target // 2
 
-        dp = [0] * (target + 1)
+        dp = [False] * (target + 1)
+        dp[0] = True
         for num in nums:
             for j in range(target, num - 1, -1):
-                if num <= j:
-                    dp[j] = max(dp[j], num + dp[j - num])
-            if dp[target] == target:
+                if dp[j - num]:
+                    dp[j] = True
+            if dp[target]:
                 return True
         return False
-
