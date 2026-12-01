@@ -1,15 +1,14 @@
 class Solution:
     def canPartition(self, nums: list[int]) -> bool:
-        target = sum(nums)
-        if target % 2 != 0:
+        total = sum(nums)
+        if total & 1:
             return False
-        target = target // 2
-        dp = [False] * (target + 1)
-        dp[0] = True
+        target = total >> 1
+        target_bit = 1 << target
+
+        bits = 1  
         for num in nums:
-            for j in range(target, num - 1, -1):
-                if dp[j - num]:
-                    dp[j] = True
-            if dp[target]:
+            bits |= bits << num
+            if bits & target_bit:
                 return True
         return False
