@@ -90,6 +90,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
@@ -147,6 +148,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 ## Breadth-First Search
@@ -159,6 +161,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,4 +211,8 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 <!---LeetCode Topics End-->
