@@ -1,20 +1,19 @@
 class Solution:
     def solveNQueens(self, n: int) -> list[list[str]]:
         board = [['.'] * n for _ in range(n)]
-        ans, path = [], []
+        ans = []
 
-        def solve(start):
-            for i in range(start, n):
-                for j in range(n):
-                    if not check(i, j):
-                           
-                        board[i][j] = 'Q'
-                        if i == n - 1:
-                            ans.append(["".join(row) for row in board])
-                        solve(i + 1)
-                        board[i][j] = '.'
+        def solve(i):
+            if i == n:
+                ans.append(["".join(row) for row in board])
                 return
-        
+
+            for j in range(n):
+                if not check(i, j):
+                    board[i][j] = 'Q'
+                    solve(i + 1)
+                    board[i][j] = '.'
+            
         def check(x, y):
             for di, dj in ((-1, 0), (-1, -1), (-1, +1)):
                 i = x
@@ -26,5 +25,6 @@ class Solution:
                     i += di
                     j += dj
             return False
+            
         solve(0)
         return ans
