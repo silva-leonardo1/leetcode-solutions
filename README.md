@@ -87,6 +87,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0039-combination-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 | [0064-minimum-path-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -132,6 +133,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 ## Math
@@ -225,4 +227,8 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
