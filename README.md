@@ -84,6 +84,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
@@ -105,6 +106,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
