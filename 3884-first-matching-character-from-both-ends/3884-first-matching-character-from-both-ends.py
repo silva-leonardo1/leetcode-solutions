@@ -1,9 +1,6 @@
 class Solution:
     def firstMatchingIndex(self, s: str) -> int:
-        l, r = 0, len(s) - 1
-        while l <= r:
-            if s[l] == s[r]:
-                return l
-            l += 1
-            r -= 1
+        for i in range(len(s)):
+            if s[i] == s[-(i+1)]:
+                return i
         return -1
