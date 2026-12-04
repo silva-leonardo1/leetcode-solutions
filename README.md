@@ -79,6 +79,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3163-string-compression-iii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3163-string-compression-iii/) | Medium |
@@ -102,6 +103,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
@@ -114,6 +116,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
 ## Counting
@@ -137,6 +140,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +180,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -224,11 +229,13 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
+| [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
