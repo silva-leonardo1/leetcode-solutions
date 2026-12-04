@@ -32,6 +32,9 @@ class Solution:
             
             board[r][c] = "#"
 
+            if not nxt.children:
+                del parent.children[ch]
+            
             for nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
                 if (0 <= nr < rows and 0 <= nc < columns) and board[nr][nc] in nxt.children:
                     dfs(nr, nc, nxt)
@@ -42,7 +45,6 @@ class Solution:
             for col in range(columns):
                 if board[row][col] in self.root.children:
                     dfs(row, col, self.root)
-
         return ans
 
 
