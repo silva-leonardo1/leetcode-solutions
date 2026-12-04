@@ -77,6 +77,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0072-edit-distance](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3163-string-compression-iii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3163-string-compression-iii/) | Medium |
@@ -218,6 +219,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Graph Theory
@@ -250,8 +252,10 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 <!---LeetCode Topics End-->
