@@ -78,6 +78,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3163-string-compression-iii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3163-string-compression-iii/) | Medium |
@@ -96,6 +97,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
+| [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -123,6 +125,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0064-minimum-path-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0064-minimum-path-sum/) | Medium |
+| [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -143,6 +146,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0052-n-queens-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0052-n-queens-ii/) | Hard |
 | [0077-combinations](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -262,4 +266,5 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 <!---LeetCode Topics End-->
