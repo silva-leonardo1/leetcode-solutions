@@ -105,6 +105,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
@@ -142,6 +143,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -244,6 +246,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -289,4 +292,20 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
