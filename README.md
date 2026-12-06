@@ -105,6 +105,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
 | [3618-split-array-by-prime-indices](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3618-split-array-by-prime-indices/) | Medium |
@@ -237,11 +238,13 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -274,4 +277,16 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
