@@ -258,6 +258,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | ------- | ------- |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0136-single-number/) | Easy |
+| [0191-number-of-1-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -310,4 +311,8 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
