@@ -97,6 +97,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0064-minimum-path-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0136-single-number](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0212-word-search-ii](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -256,6 +257,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
+| [0136-single-number](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
