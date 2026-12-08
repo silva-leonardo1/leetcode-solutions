@@ -108,6 +108,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0875-koko-eating-bananas](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
 | [3618-split-array-by-prime-indices](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3618-split-array-by-prime-indices/) | Medium |
@@ -317,4 +318,8 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
