@@ -175,6 +175,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0198-house-robber](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0338-counting-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0338-counting-bits/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -259,6 +260,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0078-subsets](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
+| [0338-counting-bits](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0338-counting-bits/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
