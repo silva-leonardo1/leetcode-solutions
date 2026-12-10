@@ -109,6 +109,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [1584-min-cost-to-connect-all-points](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
 | [3618-split-array-by-prime-indices](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3618-split-array-by-prime-indices/) | Medium |
@@ -121,6 +122,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3046-split-the-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3046-split-the-array/) | Easy |
 ## Counting
@@ -137,6 +139,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3360-stone-removal-game](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 ## Union-Find
