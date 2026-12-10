@@ -1,10 +1,8 @@
 class Solution:
     def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:
-        d = {}
-        for i in range(len(nums)):
-            d[nums[i]] = i
+        d = {val: i for i, val in enumerate(nums)}
         for old, new in operations:
-            nums[d[old]] = new
-            r = d.pop(old)
-            d[new] = r
+            i = d[old]
+            nums[i] = new
+            d[new] = i
         return nums
