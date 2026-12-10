@@ -120,6 +120,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | [0036-valid-sudoku](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0146-lru-cache](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0721-accounts-merge](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -281,6 +282,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 ## Trie
@@ -325,4 +327,12 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
