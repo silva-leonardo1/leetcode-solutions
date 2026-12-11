@@ -74,6 +74,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0072-edit-distance](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0208-implement-trie-prefix-tree](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
@@ -117,6 +118,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0013-roman-to-integer](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0127-word-ladder](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0127-word-ladder/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -163,6 +165,7 @@ Algorithm and Data Structures solutions implemented in **Python 3** with type an
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [3360-stone-removal-game](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3618-split-array-by-prime-indices](https://github.com/silva-leonardo1/leetcode-solutions/tree/main/3618-split-array-by-prime-indices/) | Medium |
 ## Binary Search
